@@ -4,7 +4,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
-| GoMMC | MMC storage system | John Kortink | EOL | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gommc/index.htm |
+| [GoMMC](http://www.zeridajh.org/hardware/gommc/index.htm) | MMC storage system | John Kortink | EOL | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gommc/index.htm |
 | GoSDC | SDC Storage system | John Kortink | Y | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gosdc/index.htm |
 | ReCo6502 | Remake of Acorn 6502 CoPro | John Kortink | EOL | Cheese | BBC B, Master | CoPro | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/reco6502/index.htm |
 | ReTuLa | Remake of Acorn Tube ULA | John Kortink | EOL | N/A | BBC B, Master | Tube | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/retula/index.htm |
