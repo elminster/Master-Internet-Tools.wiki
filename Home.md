@@ -43,17 +43,21 @@
 | Turbo MMC | MMC Storage for Acorns | ctorwy31 | Y | User Port | ALL *E | Storage | Prebuild |  |  |  |
 | ROM/SRAM Cartiridge  | Acorn BBC Micro Master RAM/ROM cartridge preloaded with eight ROM images | ctorwy31 | Y | Cartridge |  | Cartridge | Prebuild |  |  |  |
 | EEPROM Cartridge | Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM | ctorwy31 | Y | Cartridge |  | Cartridge | Prebuild |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-| Assembled from Off the Shelf Parts |  |  |  |  |  |  |  |  |  |  |
+
+
+ _**Assembled from Off the Shelf Parts **_
+
+| Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro |  |  |  |  
 
-Resellers 
+_**Resellers**_
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | C.J.Micros | ReSeller of various new (and old) products | N/A | N/A | N/A | N/A | N/A |  |  |  | http://www.cjemicros.co.uk/ |
 
-Connectors, Cables & Spares
+_**Connectors, Cables & Spares**_
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
