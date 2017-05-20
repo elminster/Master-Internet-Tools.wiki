@@ -45,12 +45,16 @@
 | EEPROM Cartridge | Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM | ctorwy31 | Y | Cartridge |  | Cartridge | Prebuild |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 | Assembled from Off the Shelf Parts |  |  |  |  |  |  |  |  |  |  |
-| PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-| Resellers |  |  |  |  |  |  |  |  |  |  |
+| PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro |  |  |  |  
+
+Resellers 
+| Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | C.J.Micros | ReSeller of various new (and old) products | N/A | N/A | N/A | N/A | N/A |  |  |  | http://www.cjemicros.co.uk/ |
-|  |  |  |  |  |  |  |  |  |  |  |
-| Connectors, Cables & Spares |  |  |  |  |  |  |  |  |  |  |
+
+Connectors, Cables & Spares
+| Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | Econet Terminator |  | Beebmaster | Y | Econet | Master, BBC *O | Comms |  |  |  |  |
 | Econet Lead |  | Beebmaster | Y | Econet | Master, BBC *O | Comms |  |  |  |  |
 | Power and ribbons? |  | Beebmaster | Y |  | BBC, Master |  |  |  |  |  |
