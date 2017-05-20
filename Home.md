@@ -45,7 +45,7 @@
 | EEPROM Cartridge | Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM | ctorwy31 | Y | Cartridge |  | Cartridge | Prebuild |  |  |  |
 
 
- _**Assembled from Off the Shelf Parts **_
+_**Assembled from Off the Shelf Parts **_
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
