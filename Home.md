@@ -51,11 +51,13 @@ _**Assembled from Off the Shelf Parts**_
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro |  |  |  |  
 
+
 _**Resellers**_
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | C.J.Micros | ReSeller of various new (and old) products | N/A | N/A | N/A | N/A | N/A |  |  |  | http://www.cjemicros.co.uk/ |
+
 
 _**Connectors, Cables & Spares**_
 
