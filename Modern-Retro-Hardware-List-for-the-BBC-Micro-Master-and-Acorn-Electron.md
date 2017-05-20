@@ -1,6 +1,7 @@
 Following is a list of Modern Hardware projects that have been created for the Acorn 8bit series of computers. They may be commercial or produced by hobbists, they maybe be open source or propritey and they maybe be supplied as a PCB, a kit, fully built or anywhere in between!
 
-_**## The Main List**_
+## _**The Main List**_
+
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | GoMMC | MMC storage system | John Kortink | EOL | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gommc/index.htm |
