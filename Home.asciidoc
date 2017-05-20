@@ -1,0 +1,62 @@
+{|
+Product|Description|Designer/s|Maintained|Connection|Compatible|Category|Built|License|Org Type|URLs
+GoMMC|MMC storage system|John Kortink|EOL|ROM Slot|ALL *|Storage|Prebuild|Propriety|Commercial|http://www.zeridajh.org/hardware/gommc/index.htm
+GoSDC|SDC Storage system|John Kortink|Y|ROM Slot|ALL *|Storage|Prebuild|Propriety|Commercial|http://www.zeridajh.org/hardware/gosdc/index.htm
+ReCo6502|Remake of Acorn 6502 CoPro|John Kortink|EOL|Cheese|"BBC B| Master"|CoPro|Prebuild|Propriety|Commercial|http://www.zeridajh.org/hardware/reco6502/index.htm
+ReTuLa|Remake of Acorn Tube ULA|John Kortink|EOL|N/A|"BBC B| Master"|Tube|Prebuild|Propriety|Commercial|http://www.zeridajh.org/hardware/retula/index.htm
+TubeSilencer|"Tube Interface voltage step down (aka silencer| muffler)"|John Kortink|Y|Tube|"BBC B| Master"|Tube|Prebuild|Propriety|Commercial|http://www.zeridajh.org/hardware/tubesilencer/index.htm
+ReCo6502Mini|Remake of 65C102 Internal CoPro|John Kortink|Y|Internal Tube|Master|CoPro|Prebuild|Propriety|Commercial|http://www.zeridajh.org/hardware/reco6502mini/index.htm
+Ethernet Module|Master series 10/100Mbps ethernet module|Sprow|Y|Internal Econet|Master|Comms|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/masternet.htm
+"3.5"" Floppy"|3.5 Disc drives compatible with the 8271 DFS via pulse modification|Sprow|?|Disc|"BBC B| Master"|Storage|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/floppydrives.htm
+Extra Serial Port|Add-on board for extra serial port|Sprow|Y|1Mhz Bus|"BBC B| Master"|Comms|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/extraserial.htm
+ARM7 Internal CoPro|Internal ARM7 coprocessor|Sprow|?|Internal Tube|Master|CoPro|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/armcopro.htm
+ARM7 External CoPro|External ARM7 coprocessor|Sprow|?|Tube|"BBC B| Master"|CoPro|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/armcopro.htm
+Speech Kit|Reprogrammable speech system|Sprow|Y|Speech Sockets|BBC B|Audio|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/speechupgrade.htm
+BeebIDE Interface|BeebIDE harddisc interface |Sprow|Y|1Mhz Bus|"BBC B| Master"|Storage|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/beebide.htm
+MiniB|The floppy disc sized BBC micro|Sprow|Y|N/A|N/A|Computer|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/minib.htm
+MS DOS FS Rom|PC DOS and Windows 95 long filename format|Sprow|Y|ROM Slot|"BBC B| Master"|ROM|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/dosfs.htm
+8MB RAM Disc|High Speed RAM disc|Sprow|Y|1Mhz Bus|"BBC B| Master"|Storage|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/ramdisc.htm
+Y2k ROM|Fixes Year 2000 problem on Master|Sprow|Y|ROM Slot|Master|ROM|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/doomsday.htm
+ROM Cartridge|Spare ROM/RAM cartridges|Sprow|Y|Cartridge|"Electron| Master"|Cartridge|Prebuild|Propriety|Commercial|http://www.sprow.co.uk/bbc/cartridges.htm
+BeebSID|Expansion with C64 SID Music Chip|MartinB|S: Prime|1Mhz Bus|ALL *E|Audio|Kit|Open Source|Not for Profit|http://stardot.org.uk/forums/viewtopic.php?f=3&t=2530&hilit=Beebsid
+Master Ram Board|Remake of Slogger MRB|Prime|?|CPU Socket|Electron|ShadowRAM|Prebuild|||
+Electron Plus 3 RAM/ROM |Plus 3 RAM/ROM board|Prime|?|Internal Plus3|Electron||Kit|Open Source|Not for Profit|http://stardot.org.uk/forums/viewtopic.php?f=3&t=8706
+Electron User Port||MartinB||Cartridge|Electron|Expansion||||
+Internal Data Centre||RetroClinic|Y|1Mhz Bus|"BBC B| Master"|Storage|Prebuild|||http://www.retroclinic.com/acorn/datacentre/datacentre.htm
+External Data Centre||RetroClinic|Y|1Mhz Bus|ALL *E|Storage|Prebuild|||http://www.ebay.co.uk/usr/retroclinic
+BBC 1770 Upgrade||RetroClinic|Y||BBC B|Storage|Kit|||http://www.ebay.co.uk/usr/retroclinic
+BBC B+ ROM Switcher||RetroClinic|Y|ROM Slot|BBC B+|MOS|Prebuild|||http://www.ebay.co.uk/usr/retroclinic
+Master ROM Switcher||RetroClinic|Y|ROM Slot|Master|MOS|Prebuild|||http://www.ebay.co.uk/usr/retroclinic
+BeebMaster Econet Clock||Beebmaster|Y|Econet|"BBC B| Master"|Comms|Prebuild|||
+BeedMaster Econet Module||Beebmaster|Y|Internal Econet|Master|Comms|Prebuild|||
+Palettemate Remake||RobC|Prototyping||BBC B|Video||||http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107
+Beebscsi|||?|1Mhz Bus|ALL * E|Storage|Kit|||
+ATI||Dave Hitchins|Y|Cartridge||Expansion|Custom|||
+ARA||Dave Hitchins|Y|Cartridge|"Electron| Master"|Expansion|Custom|||
+ABR||Dave Hitchins|Y|Cartridge|"Electron| Master"|Expansion|Custom|||
+AP6||Dave Hitchins|Y|Internal Plus1|Electron|Expansion|Custom|||
+MGC||Dave Hitchins|Y|Cartridge|Electron|Expansion|Prebuild|||
+AP5||Dave Hitchins|Y|Cartridge|Electron|Expansion|Custom|||
+Match box copro||||Tube|ALL *E|CoPro|Kit|||
+BeebOPL||lazarusr|N|1Mhz Bus|ALL *E|Audio|Kit|||http://stardot.org.uk/forums/viewtopic.php?t=11434
+Acorn Master Switcher|MOS ROM Switcher for BBC Master|ctorwy31|Y|ROM Slot|Master|MOS|Prebuild|||
+Turbo MMC|MMC Storage for Acorns|ctorwy31|Y|User Port|ALL *E|Storage|Prebuild|||
+ROM/SRAM Cartiridge |Acorn BBC Micro Master RAM/ROM cartridge preloaded with eight ROM images|ctorwy31|Y|Cartridge||Cartridge|Prebuild|||
+EEPROM Cartridge|Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM|ctorwy31|Y|Cartridge||Cartridge|Prebuild|||
+||||||||||
+Assembled from Off the Shelf Parts||||||||||
+PiTube|RPi Software + 5v Step down design to turn RPi into a CoPro|Hoglet/BigEd|Y|N/A|ALL *E|CoPro||||
+||||||||||
+Resellers||||||||||
+C.J.Micros|ReSeller of various new (and old) products|N/A|N/A|N/A|N/A|N/A||||http://www.cjemicros.co.uk/
+||||||||||
+"Connectors| Cables & Spares"||||||||||
+Econet Terminator||Beebmaster|Y|Econet|"Master| BBC *O"|Comms||||
+Econet Lead||Beebmaster|Y|Econet|"Master| BBC *O"|Comms||||
+Power and ribbons?||Beebmaster|Y||"BBC| Master"|||||
+Serial Cables||Sprow|Y|RS432|"BBC| Master"|Comms||||
+Ethernet Cables DIN->RJ45||Sprow|Y|Econet|Master|Comms||||
+Cap Replacement Kit||RetroClinic|Y|N/A|BBC|Repair|Kit|||
+Cap Replacement Kit||ctorwy31|Y|N/A|BBC|Repair|Kit|||
+Battery Packs|Replacement Battery Pack for Master|RetroClinic|Y|N/A|Master|Repair|Prebuild|Other|Commercial|http://www.retroclinic.com/acorn/mbattery/mbattery.htm
+Manuals|Various Manual Reprints for Acrorn's|RetroClinic|Y|N/A|ALL|Books|Prebuild|Other|Commercial|http://www.retroclinic.com/acorn/manuals/manuals.htm|}
