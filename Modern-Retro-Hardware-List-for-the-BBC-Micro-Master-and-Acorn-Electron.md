@@ -1,3 +1,6 @@
+Following is a list of Modern Hardware projects that have been created for the Acorn 8bit series of computers. They may be commercial or produced by hobbists, they maybe be open source or propritey and they maybe be supplied as a PCB, a kit, fully built or anywhere in between!
+
+_**## The Main List**_
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
 | GoMMC | MMC storage system | John Kortink | EOL | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gommc/index.htm |
@@ -47,7 +50,7 @@
 
 ***
 
-_**Assembled from Off the Shelf Parts**_
+## _**Assembled from Off the Shelf Parts**_
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
@@ -56,7 +59,7 @@ _**Assembled from Off the Shelf Parts**_
 
 ***
 
-_**Resellers**_
+## _**Resellers**_
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
@@ -65,7 +68,7 @@ _**Resellers**_
 
 ***
 
-_**Connectors, Cables & Spares**_
+## _**Connectors, Cables & Spares**_
 
 | Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
