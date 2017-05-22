@@ -51,12 +51,12 @@ Following is a list of Modern Hardware projects that have been created for the A
 
 ***
 
-## _**Assembled from Off the Shelf Parts**_
+## _**Hardware System Integration Software**_
 
-| Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
-|---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
-| PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro |  |  |  |  
-
+| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro | Custom | Open Source | Not for Profit |  |
+| UPURS | The main software for the UPURS system. Also requires a user poty serial cable and the correct USB Serial dongle. | MartinB | Y | User Port | All *E | Comms | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=12&t=3114&hilit=UPURS |
 
 ***
 
