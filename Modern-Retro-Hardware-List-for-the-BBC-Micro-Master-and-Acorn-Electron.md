@@ -58,30 +58,32 @@ Following is a list of Modern Hardware projects that have been created for the A
 
 | Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
-| PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro | Custom | Open Source | Not for Profit |  |
+| PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro | Custom | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect |
 | UPURS | The main software for the UPURS system. Also requires a user port serial cable and the correct USB Serial dongle. | MartinB | Y | User Port | All *E | Comms | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=12&t=3114&hilit=UPURS |
+| I2C (4 U) | Software on a ROM to glue an Acorn to I2C devices | MartinB | Y | User Port | All *E | Comms | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=10966 |
+
 
 ***
 
 ## _**Resellers**_
 
-| Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
-|---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
-| C.J.Micros | ReSeller of various new (and old) products | N/A | N/A | N/A | N/A | N/A |  |  |  | http://www.cjemicros.co.uk/ |
+| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| C.J.Micros | ReSeller of various new (and old) products | N/A | N/A | N/A | N/A | N/A | Custom | Other | Commercial | http://www.cjemicros.co.uk/ |
 
 
 ***
 
 ## _**Connectors, Cables & Spares**_
 
-| Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
-|---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
-| Econet Terminator |  | Beebmaster | Y | Econet | Master, BBC *O | Comms |  |  |  |  |
-| Econet Lead |  | Beebmaster | Y | Econet | Master, BBC *O | Comms |  |  |  |  |
-| Power and ribbons? |  | Beebmaster | Y |  | BBC, Master |  |  |  |  |  |
-| Serial Cables |  | Sprow | Y | RS432 | BBC, Master | Comms |  |  |  |  |
-| Ethernet Cables DIN-&gt;RJ45 |  | Sprow | Y | Econet | Master | Comms |  |  |  |  |
-| Cap Replacement Kit |  | RetroClinic | Y | N/A | BBC | Repair | Kit |  |  |  |
-| Cap Replacement Kit |  | ctorwy31 | Y | N/A | BBC | Repair | Kit |  |  |  |
+| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| Econet Terminator | Terminators to terminate an Econet | Beebmaster | Y | Econet | Master, BBC *O | Comms | Prebuild | Open Source | Not for Profit | http://www.beebmaster.co.uk/BeebShop/Default.html |
+| Econet Lead | Connection leads for Econet | Beebmaster | Y | Econet | Master, BBC *O | Comms | Prebuild | Open Source | Not for Profit | http://www.beebmaster.co.uk/BeebShop/Default.html |
+| Power and ribbons? | Various power and Ribbon Cables | Beebmaster | Y |  | BBC, Master | Various | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/Default.html |
+| Serial Cables | BBC to PC Serial Crossover Cable | Sprow | Y | RS432 | BBC, Master | Comms | Prebuild | Open Source | Commercial | http://www.sprow.co.uk/bbc/extraserial.htm |
+| Ethernet Cables DIN-&gt;RJ45 | Connect Sprow Ethernet Module to a Switch/Router | Sprow | Y | Econet | Master | Comms | Prebuild | Open Source | Commercial | http://www.sprow.co.uk/bbc/masternet.htm |
+| Cap Replacement Kit | Kit containing the Caps to be replaced in PSU on old Beebs | RetroClinic | Y | N/A | BBC | Repair | Kit | Other | Commercial | http://www.ebay.co.uk/usr/retroclinic |
+| Cap Replacement Kit | Kit containing the Caps to be replaced in PSU on old Beebs | ctorwy31 | Y | N/A | BBC | Repair | Kit | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | Battery Packs | Replacement Battery Pack for Master | RetroClinic | Y | N/A | Master | Repair | Prebuild | Other | Commercial | http://www.retroclinic.com/acorn/mbattery/mbattery.htm |
 | Manuals | Various Manual Reprints for Acrorn's | RetroClinic | Y | N/A | ALL | Books | Prebuild | Other | Commercial | http://www.retroclinic.com/acorn/manuals/manuals.htm |
