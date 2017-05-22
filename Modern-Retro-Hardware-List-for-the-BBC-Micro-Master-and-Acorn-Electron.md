@@ -25,7 +25,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | BeebSID | Expansion with C64 SID Music Chip | MartinB | S: Prime | 1Mhz Bus | ALL *E | Audio | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=2530&hilit=Beebsid |
 | Master Ram Board | Remake of Slogger MRB | Prime | ? | CPU Socket | Electron | ShadowRAM | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=6729 |
 | Electron Plus 3 RAM/ROM  | Plus 3 RAM/ROM board | Prime | ? | Internal Plus3 | Electron | Expansion | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=8706 |
-| Electron User Port |  | MartinB | Sixxdog_uk | Cartridge | Electron | Expansion |  | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=12817&hilit=Electron+user+port |
+| Electron User/UPURS Ports | Twin User and One UPURS Port | MartinB | Sixxdog_uk | Cartridge | Electron | Expansion |  | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=12817&hilit=Electron+user+port |
 | Internal Data Centre | USB, CF, IDE, NVRAM with 1MB Flash RAM. Fits internally. | RetroClinic | Y | 1Mhz Bus | BBC B, Master | Storage | Prebuild | Propriety | Commercial | http://www.retroclinic.com/acorn/datacentre/datacentre.htm |
 | External Data Centre | USB, CF, IDE, NVRAM with 1MB Flash RAM. Fits iexternally. | RetroClinic | Y | 1Mhz Bus | ALL *E | Storage | Prebuild | Propriety | Commercial | http://www.ebay.co.uk/usr/retroclinic |
 | BBC 1770 Upgrade | 1770 Disc Upgrade Kit | RetroClinic | Y | Disc IC Socket | BBC B | Storage | Kit | Other | Commercial | http://www.ebay.co.uk/usr/retroclinic |
@@ -50,7 +50,9 @@ Following is a list of Modern Hardware projects that have been created for the A
 | BBC Micro 1772 Disc Upgrade | 1772 Disc Upgrade PCB + DFS & DDFS ROMS | ctorwy31 | Y | Disc IC Socket | BBC B | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | 32kB RAM & 32kB ROM | 32 kB RAM/ROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other |  | http://www.boobip.com/index.php/hardware/32kb-ram-32kb-rom |
 | 64kB EEPROM module | 64kB EEPROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other |  | http://www.boobip.com/index.php/hardware/64kb-eeprom |
-
+| External PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Tube | ALL *E | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
+| Under PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v, fits underneath to the external tube connector for use with Pi Zero only. | Kjell | Y | Tube | BBC, Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
+| Internal PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Internal Tube | Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 
 ***
 
