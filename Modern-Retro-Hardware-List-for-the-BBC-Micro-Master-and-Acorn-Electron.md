@@ -2,9 +2,9 @@ Following is a list of Modern Hardware projects that have been created for the A
 
 ## _**The Main List**_
 
-| Product | Description | Designers | Maintained | Connection | Compatible | Category | Built | License | Org_Type | URLs |
-|---------|-------------|-----------|------------|------------|------------|----------|-------|---------|----------|------|
-| [GoMMC](http://www.zeridajh.org/hardware/gommc/index.htm) | MMC storage system | John Kortink | EOL | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gommc/index.htm |
+| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| GoMMC | MMC storage system | John Kortink | EOL | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gommc/index.htm |
 | GoSDC | SDC Storage system | John Kortink | Y | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gosdc/index.htm |
 | ReCo6502 | Remake of Acorn 6502 CoPro | John Kortink | EOL | Cheese | BBC B, Master | CoPro | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/reco6502/index.htm |
 | ReTuLa | Remake of Acorn Tube ULA | John Kortink | EOL | N/A | BBC B, Master | Tube | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/retula/index.htm |
@@ -23,30 +23,33 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Y2k ROM | Fixes Year 2000 problem on Master | Sprow | Y | ROM Slot | Master | ROM | Prebuild | Propriety | Commercial | http://www.sprow.co.uk/bbc/doomsday.htm |
 | ROM Cartridge | Spare ROM/RAM cartridges | Sprow | Y | Cartridge | Electron, Master | Cartridge | Prebuild | Propriety | Commercial | http://www.sprow.co.uk/bbc/cartridges.htm |
 | BeebSID | Expansion with C64 SID Music Chip | MartinB | S: Prime | 1Mhz Bus | ALL *E | Audio | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=2530&hilit=Beebsid |
-| Master Ram Board | Remake of Slogger MRB | Prime | ? | CPU Socket | Electron | ShadowRAM | Prebuild |  |  |  |
-| Electron Plus 3 RAM/ROM  | Plus 3 RAM/ROM board | Prime | ? | Internal Plus3 | Electron |  | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=8706 |
-| Electron User Port |  | MartinB |  | Cartridge | Electron | Expansion |  |  |  |  |
-| Internal Data Centre |  | RetroClinic | Y | 1Mhz Bus | BBC B, Master | Storage | Prebuild |  |  | http://www.retroclinic.com/acorn/datacentre/datacentre.htm |
-| External Data Centre |  | RetroClinic | Y | 1Mhz Bus | ALL *E | Storage | Prebuild |  |  | http://www.ebay.co.uk/usr/retroclinic |
-| BBC 1770 Upgrade |  | RetroClinic | Y |  | BBC B | Storage | Kit |  |  | http://www.ebay.co.uk/usr/retroclinic |
-| BBC B+ ROM Switcher |  | RetroClinic | Y | ROM Slot | BBC B+ | MOS | Prebuild |  |  | http://www.ebay.co.uk/usr/retroclinic |
-| Master ROM Switcher |  | RetroClinic | Y | ROM Slot | Master | MOS | Prebuild |  |  | http://www.ebay.co.uk/usr/retroclinic |
-| BeebMaster Econet Clock |  | Beebmaster | Y | Econet | BBC B, Master | Comms | Prebuild |  |  |  |
-| BeedMaster Econet Module |  | Beebmaster | Y | Internal Econet | Master | Comms | Prebuild |  |  |  |
-| Palettemate Remake |  | RobC | Prototyping |  | BBC B | Video |  |  |  | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
-| Beebscsi |  |  | ? | 1Mhz Bus | ALL * E | Storage | Kit |  |  |  |
-| ATI |  | Dave Hitchins | Y | Cartridge |  | Expansion | Custom |  |  |  |
-| ARA |  | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom |  |  |  |
-| ABR |  | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom |  |  |  |
-| AP6 |  | Dave Hitchins | Y | Internal Plus1 | Electron | Expansion | Custom |  |  |  |
-| MGC |  | Dave Hitchins | Y | Cartridge | Electron | Expansion | Prebuild |  |  |  |
-| AP5 |  | Dave Hitchins | Y | Cartridge | Electron | Expansion | Custom |  |  |  |
-| Match box copro |  |  |  | Tube | ALL *E | CoPro | Kit |  |  |  |
-| BeebOPL |  | lazarusr | N | 1Mhz Bus | ALL *E | Audio | Kit |  |  | http://stardot.org.uk/forums/viewtopic.php?t=11434 |
-| Acorn Master Switcher | MOS ROM Switcher for BBC Master | ctorwy31 | Y | ROM Slot | Master | MOS | Prebuild |  |  |  |
-| Turbo MMC | MMC Storage for Acorns | ctorwy31 | Y | User Port | ALL *E | Storage | Prebuild |  |  |  |
-| ROM/SRAM Cartiridge  | Acorn BBC Micro Master RAM/ROM cartridge preloaded with eight ROM images | ctorwy31 | Y | Cartridge |  | Cartridge | Prebuild |  |  |  |
-| EEPROM Cartridge | Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM | ctorwy31 | Y | Cartridge |  | Cartridge | Prebuild |  |  |  |
+| Master Ram Board | Remake of Slogger MRB | Prime | ? | CPU Socket | Electron | ShadowRAM | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=6729 |
+| Electron Plus 3 RAM/ROM  | Plus 3 RAM/ROM board | Prime | ? | Internal Plus3 | Electron | Expansion | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=8706 |
+| Electron User Port |  | MartinB | Sixxdog_uk | Cartridge | Electron | Expansion |  | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=12817&hilit=Electron+user+port |
+| Internal Data Centre | USB, CF, IDE, NVRAM with 1MB Flash RAM. Fits internally. | RetroClinic | Y | 1Mhz Bus | BBC B, Master | Storage | Prebuild | Propriety | Commercial | http://www.retroclinic.com/acorn/datacentre/datacentre.htm |
+| External Data Centre | USB, CF, IDE, NVRAM with 1MB Flash RAM. Fits iexternally. | RetroClinic | Y | 1Mhz Bus | ALL *E | Storage | Prebuild | Propriety | Commercial | http://www.ebay.co.uk/usr/retroclinic |
+| BBC 1770 Upgrade | 1770 Disc Upgrade Kit | RetroClinic | Y | Disc IC Socket | BBC B | Storage | Kit | Other | Commercial | http://www.ebay.co.uk/usr/retroclinic |
+| BBC B+ ROM Switcher | B+ MOS switch between 2.0 and 1.2 | RetroClinic | Y | ROM Slot | BBC B+ | MOS | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/retroclinic |
+| Master ROM Switcher | Master MOS Switch - 3.5, 3.2, 2.0 and 1.2 | RetroClinic | Y | ROM Slot | Master | MOS | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/retroclinic |
+| BeebMaster Econet Clock | Econet Clock for running your own Econet network | Beebmaster | Y | Econet | BBC B, Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMClock.html |
+| BeedMaster Econet Module | Remake of Master Intenral Econet Module | Beebmaster | Y | Internal Econet | Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMEconet.html |
+| Palettemate Remake | GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Prototyping | Video Socket | Master | Video | TBC | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
+| Beebscsi | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | ? | 1Mhz Bus | ALL * E | Storage | Kit | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
+| ATI | Tube Interface for the Electron | Dave Hitchins | Y | Cartridge |  | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5588 |
+| ARA | ROM Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5555 |
+| ABR | Advance Battery Backed Ram Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5672 |
+| AP6 | Remake of PRES AP6. Internal ROM expansion for Plus1 | Dave Hitchins | Y | Internal Plus1 | Electron | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=6280 |
+| MGC | Mega Games Cartridge. Programmable 200+ Game slots with interative menu | Dave Hitchins | Y | Cartridge | Electron | Expansion | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=1&t=8246 |
+| AP5 | Remake of PRES AP5. User, Tube and 1Mhz Port Cart | Dave Hitchins | Y | Cartridge | Electron | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=8602 |
+| Match box copro | CoPro reproduced on a matchbox  | Hoglet/Flynnjs/BigEd | Y - flynnjs? | Tube | ALL *E | CoPro | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=8932 |
+| BeebOPL | Yamaha circa 1980 Midi Chip Expansion | lazarusr | N | 1Mhz Bus | ALL *E | Audio | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?t=11434 |
+| Acorn Master Switcher | MOS ROM Switcher for BBC Master | ctorwy31 | Y | ROM Slot | Master | MOS | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
+| Turbo MMC | MMC Storage for Acorns | ctorwy31 | Y | User Port | ALL *E | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
+| ROM/SRAM Cartiridge  | Acorn BBC Micro Master RAM/ROM cartridge preloaded with eight ROM images | ctorwy31 | Y | Cartridge | Master | Cartridge | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
+| EEPROM Cartridge | Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM | ctorwy31 | Y | Cartridge | Master | Cartridge | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
+| BBC Micro 1772 Disc Upgrade | 1772 Disc Upgrade PCB + DFS & DDFS ROMS | ctorwy31 | Y | Disc IC Socket | BBC B | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
+| 32kB RAM & 32kB ROM | 32 kB RAM/ROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other |  | http://www.boobip.com/index.php/hardware/32kb-ram-32kb-rom |
+| 64kB EEPROM module | 64kB EEPROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other |  | http://www.boobip.com/index.php/hardware/64kb-eeprom |
 
 
 ***
