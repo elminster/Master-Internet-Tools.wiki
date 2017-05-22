@@ -89,3 +89,12 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Cap Replacement Kit | Kit containing the Caps to be replaced in PSU on old Beebs | ctorwy31 | Y | N/A | BBC | Repair | Kit | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | Battery Packs | Replacement Battery Pack for Master | RetroClinic | Y | N/A | Master | Repair | Prebuild | Other | Commercial | http://www.retroclinic.com/acorn/mbattery/mbattery.htm |
 | Manuals | Various Manual Reprints for Acrorn's | RetroClinic | Y | N/A | ALL | Books | Prebuild | Other | Commercial | http://www.retroclinic.com/acorn/manuals/manuals.htm |
+
+
+***
+## _**Unique'ish DIY Projects**_
+This section covers any recent new or remakes of DIY projects that dont have an equivalent kit/prebuilt option above. There are 1000's of other DIY projects in Mags, Books and on the Web; But only a handful of really useful ones (that have been reimagined) currently appear here.
+
+| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| 2 or more User Ports | Need more user ports on your BBC | Mike Cook | Sweh Rework | User Port | BBC B | Expansion | Custom | Open Source | Not for Profit | http://sweh.spuddy.org/Beeb/2nd_User_Port/ |
