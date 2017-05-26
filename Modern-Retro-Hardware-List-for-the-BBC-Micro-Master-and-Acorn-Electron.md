@@ -33,7 +33,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Master ROM Switcher | Master MOS Switch - 3.5, 3.2, 2.0 and 1.2 | RetroClinic | Y | ROM Slot | Master | MOS | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/retroclinic |
 | BeebMaster Econet Clock | Econet Clock for running your own Econet network | Beebmaster | Y | Econet | BBC B, Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMClock.html |
 | BeedMaster Econet Module | Remake of Master Intenral Econet Module | Beebmaster | Y | Internal Econet | Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMEconet.html |
-| Palettemate Remake | GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Prototyping | Video Socket | Master | Video | TBC | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
+| VideoNuLA | Palettemate Remada and improved. GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Prototyping | Video Socket | Master | Video | TBC | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
 | Beebscsi | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | ? | 1Mhz Bus | ALL * E | Storage | Kit | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
 | ATI | Tube Interface for the Electron | Dave Hitchins | Y | Cartridge |  | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5588 |
 | ARA | ROM Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5555 |
@@ -53,6 +53,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | External PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Tube | ALL *E | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 | Under PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v, fits underneath to the external tube connector for use with Pi Zero only. | Kjell | Y | Tube | BBC, Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 | Internal PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Internal Tube | Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
+| DIY Master Quad ROM Switch | Kit based ROM MOS Switcher | Kjell | Y | ROM Slot | Master | MOS | Kit | Open Source | Not for Profit | http://www.sundby.com/index.php/diy-bbc-master-quad-os-rom-switch/ |
 
 ***
 
@@ -61,8 +62,22 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
 | PiTube | RPi Software + 5v Step down design to turn RPi into a CoPro | Hoglet/BigEd | Y | N/A | ALL *E | CoPro | Custom | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect |
-| UPURS | The main software for the UPURS system. Also requires a user port serial cable and the correct USB Serial dongle. | MartinB | Y | User Port | All *E | Comms | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=12&t=3114&hilit=UPURS |
+| UPURS | The main software for the UPURS system. Also requires a user port serial cable and the correct USB Serial dongle. | MartinB | Y | User Port | All *E | Comms | Custom | Open Source | Not for Profit | http://www.retro-kit.co.uk/UPURS/\n |
 | I2C (4 U) | Software on a ROM to glue an Acorn to I2C devices | MartinB | Y | User Port | All *E | Comms | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=10966 |
+
+
+***
+## _**DIY - Relevant DIY project not covered by above**_
+This section covers any recent new or remakes of DIY projects that dont have an equivalent kit/prebuilt option above. There are 1000's of other DIY projects in Mags, Books and on the Web; But only a handful of really useful ones (that have been reimagined) currently appear here.
+
+| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| 2 or more User Ports | Need more user ports on your BBC | Mike Cook | Sweh Rework | User Port | BBC B | Expansion | Design Only | Open Source | Not for Profit | http://sweh.spuddy.org/Beeb/2nd_User_Port/ |
+| Electron Breakout Cartridge | Breakout circuit board in cartridge format for the Electron | Paul Boddie | N/A | Cartridge | Electron | Prototyping | PCB Only | Open Source | Not for Profit | https://oshpark.com/shared_projects/648KdmKd |
+| Dual Digital Joystick Adapters | Dual Digital Joystick Adapters, converts analoge port to digital | Bryce | Y | Analogue Port | ALL | User Interface | Prebuild | Other | Not for Profit | http://www.amibay.com/showthread.php?76794-BBC-Electron-Dual-Digital-Joystick-Adapters/page11 |
+| 32k Flash Cart | Simple Flash memory cartridge | myelin | Y | Cartridge | Electron | Storage | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12730 |
+| USB Cart Interface | Read Electrons Cartridges from a PC/MAC | myelin | Y | Cartridge | Electron | Cart Reader | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12964 |
+| 3-Cart Expansion | Plus1 Carrtridge Slot replacement, with one extra cartridge slots | myelin | Y | Cartridge | Electron | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13089 |
 
 
 ***
@@ -89,12 +104,5 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Cap Replacement Kit | Kit containing the Caps to be replaced in PSU on old Beebs | ctorwy31 | Y | N/A | BBC | Repair | Kit | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | Battery Packs | Replacement Battery Pack for Master | RetroClinic | Y | N/A | Master | Repair | Prebuild | Other | Commercial | http://www.retroclinic.com/acorn/mbattery/mbattery.htm |
 | Manuals | Various Manual Reprints for Acrorn's | RetroClinic | Y | N/A | ALL | Books | Prebuild | Other | Commercial | http://www.retroclinic.com/acorn/manuals/manuals.htm |
-
-
-***
-## _**Unique'ish DIY Projects**_
-This section covers any recent new or remakes of DIY projects that dont have an equivalent kit/prebuilt option above. There are 1000's of other DIY projects in Mags, Books and on the Web; But only a handful of really useful ones (that have been reimagined) currently appear here.
-
-| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
-|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
-| 2 or more User Ports | Need more user ports on your BBC | Mike Cook | Sweh Rework | User Port | BBC B | Expansion | Custom | Open Source | Not for Profit | http://sweh.spuddy.org/Beeb/2nd_User_Port/ |
+| RGB Scart Lead | RGB Scart Lead Video TV Cable | retrocomputershack | Y | RGB | ALL | Video | Prebuild | Other | Commercial | http://www.ebay.co.uk/itm/250877464070?_trksid=p2060353.m1438.l2649&ssPageName=STRK%3AMEBIDX%3AIT |
+| Cassette Lead | Cable to connect Beeb to Cassette | retrocomputershack | Y | Cassette Port | ALL | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/itm/250877464070 |
