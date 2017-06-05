@@ -88,10 +88,15 @@ This section covers any recent new or remakes of DIY projects that dont have an 
 |---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
 | 2 or more User Ports | Need more user ports on your BBC | Mike Cook | Sweh Rework | User Port | BBC B | Expansion | Design Only | Open Source | Not for Profit | http://sweh.spuddy.org/Beeb/2nd_User_Port/ |
 | Electron Breakout Cartridge | Breakout circuit board in cartridge format for the Electron | Paul Boddie | N/A | Cartridge | Electron | Prototyping | PCB Only | Open Source | Not for Profit | https://oshpark.com/shared_projects/648KdmKd |
-| Dual Digital Joystick Adapters | Dual Digital Joystick Adapters, converts analoge port to digital | Bryce | Y | Analogue Port | ALL | User Interface | Prebuild | Other | Not for Profit | http://www.amibay.com/showthread.php?76794-BBC-Electron-Dual-Digital-Joystick-Adapters/page11 |
 | 32k Flash Cart | Simple Flash memory cartridge | myelin | Y | Cartridge | Electron | Storage | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12730 |
 | USB Cart Interface | Read Electrons Cartridges from a PC/MAC | myelin | Y | Cartridge | Electron | Cart Reader | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12964 |
 | 3-Cart Expansion | Plus1 Carrtridge Slot replacement, with one extra cartridge slots | myelin | Y | Cartridge | Electron | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13089 |
+| Elk PiTubeDirect | Electron cartridge interface for PiTubeDirect | myelin | Y | Cartridge | Electron | CoPro | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=11325&start=720#p166961 |
+| EEPROM  | Original EEPROM 'ROM' design, now incorporated into many projecs in the list. | MartinB | Various | ROM Slot | All | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=7393&hilit=Eeprom |
+| Master UPURS Port | Plus 6522 boardinto internal Econet to turn into a user port for UPURS | Sydney | Y | Internal Econet | Master | Comms | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=7149 |
+| Extra Master User Ports | Use the Internal SCSI/Modem port  for some extra user ports | Sydney | Y | Internal SCSI/Modem | Master | Comms | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9403 |
+| High Density Disk 1772 Mod | High Density Disk Mod, versions for Beeb and Electron AP4 | MartinB | Y | Disc IC Socket | All | Storage | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=1884&start=60#p14648 |
+| MMBeeb | Much copied and tweaked MMC storage medium for the Beeb (and anything with a user port) | Martin Mather | Y - Stardot | User Port | ALL *E | Storage | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=1919&start=0 |
 
 
 ***
