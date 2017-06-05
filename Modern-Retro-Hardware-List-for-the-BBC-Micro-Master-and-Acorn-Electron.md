@@ -106,6 +106,8 @@ This section covers any recent new or remakes of DIY projects that dont have an 
 | Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
 |---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
 | C.J.Micros | ReSeller of various new (and old) products | N/A | N/A | N/A | N/A | N/A | Custom | Other | Commercial | http://www.cjemicros.co.uk/ |
+| RetroClinic | Many spares, refurbs and repair services | N/A | N/A | N/A | N/A | N/A | Custom | Other | Commercial | http://www.retroclinic.com/ |
+
 
 
 ***
