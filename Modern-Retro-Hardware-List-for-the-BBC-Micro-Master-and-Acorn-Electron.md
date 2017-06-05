@@ -34,7 +34,8 @@ Following is a list of Modern Hardware projects that have been created for the A
 | BeebMaster Econet Clock | Econet Clock for running your own Econet network | Beebmaster | Y | Econet | BBC B, Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMClock.html |
 | BeedMaster Econet Module | Remake of Master Intenral Econet Module | Beebmaster | Y | Internal Econet | Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMEconet.html |
 | VideoNuLA | Palettemate Remada and improved. GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Prototyping | Video Socket | Master | Video | TBC | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
-| Beebscsi | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | ? | 1Mhz Bus | ALL * E | Storage | Kit | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
+| Beebscsi | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | ? | Internal SCSI/Modem | ALL * E | Storage | Kit | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
+| Small Mouse 2 | Universal USB to Quadrature mouse converter | simoni | TheCorfiot | User Port | ALL * E | User Interface | Custom | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=827 |
 | ATI | Tube Interface for the Electron | Dave Hitchins | Y | Cartridge |  | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5588 |
 | ARA | ROM Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5555 |
 | ABR | Advance Battery Backed Ram Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5672 |
@@ -48,12 +49,25 @@ Following is a list of Modern Hardware projects that have been created for the A
 | ROM/SRAM Cartiridge  | Acorn BBC Micro Master RAM/ROM cartridge preloaded with eight ROM images | ctorwy31 | Y | Cartridge | Master | Cartridge | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | EEPROM Cartridge | Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM | ctorwy31 | Y | Cartridge | Master | Cartridge | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | BBC Micro 1772 Disc Upgrade | 1772 Disc Upgrade PCB + DFS & DDFS ROMS | ctorwy31 | Y | Disc IC Socket | BBC B | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
-| 32kB RAM & 32kB ROM | 32 kB RAM/ROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other |  | http://www.boobip.com/index.php/hardware/32kb-ram-32kb-rom |
-| 64kB EEPROM module | 64kB EEPROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other |  | http://www.boobip.com/index.php/hardware/64kb-eeprom |
+| 32kB RAM & 32kB ROM | 32 kB RAM/ROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/index.php/hardware/32kb-ram-32kb-rom |
+| 64kB EEPROM module | 64kB EEPROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/index.php/hardware/64kb-eeprom |
+| Model B paged ROM breakout boards | Access BBCs ROM externally | cmorley | Last Run | ROM Slot | BBC B | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12753 |
 | External PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Tube | ALL *E | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 | Under PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v, fits underneath to the external tube connector for use with Pi Zero only. | Kjell | Y | Tube | BBC, Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 | Internal PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Internal Tube | Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 | DIY Master Quad ROM Switch | Kit based ROM MOS Switcher | Kjell | Y | ROM Slot | Master | MOS | Kit | Open Source | Not for Profit | http://www.sundby.com/index.php/diy-bbc-master-quad-os-rom-switch/ |
+| Dual Digital Joystick Adapters | Dual Digital Joystick Adapters, converts analoge port to digital | Bryce | Y | Analogue Port | ALL | User Interface | Prebuild | Other | Not for Profit | http://www.amibay.com/showthread.php?76794-BBC-Electron-Dual-Digital-Joystick-Adapters/page11 |
+| RAMagic | PC to Beeb File Transfer. RTC, 32KB NVRAM, 16K SRAM | MartinB | EOL? | ROM Slot | BBC B, Master | Expansion | Prebuild | Other | Not for Profit | http://chrisacorns.computinghistory.org.uk/New4Old/MBarr_RAMagic.html |
+| Atom 32K RAM/ROM | Provides 32K RAM, sideways Rom and a faster 6502 Clock Speed. | Prime | ? |  | Atom | Expansion | Prebuild | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?t=5056 |
+| Atom Floppy Board | WD177x Floppy Controller board | Prime | ? |  | Atom | Storage | Prebuild | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=10351 |
+| Atom Colour Board |  | Prime | Shelved? |  | Atom | Video |  |  | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=10158 |
+| AtoMMC2 SC Card | MMC Storage for Acorn Atoms | SirMorris |  |  | Atom | Storage |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=8&t=2888 |
+| Atom 6809 Second Processor | 6809 CoPro fro the Atom | Roland |  |  | Atom | CoPro |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=8518 |
+| Atom 2015 Remake | Remake of the Atom from ground up | Roland | Y | N/A | Atom | Computer | PCB Only | Open Source | Not for Profit | http://diy.acornatom.nl/links.html |
+| Atom GODIL Video Adapter |  | Hoglet |  |  | Atom | Video |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=7320 |
+| Atom Tube Interface | Tube interface for CoPro on ATOM | Hoglet |  |  | Atom | Tube |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=10090 |
+| Atom FPGA |  | Hoglet (AlanD) |  | Tube | Atom | CoPro |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=6313 |
+
 
 ***
 
