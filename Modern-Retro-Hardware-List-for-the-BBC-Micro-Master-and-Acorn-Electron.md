@@ -34,8 +34,8 @@ Following is a list of Modern Hardware projects that have been created for the A
 | BeebMaster Econet Clock | Econet Clock for running your own Econet network | Beebmaster | Y | Econet | BBC B, Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMClock.html |
 | BeedMaster Econet Module | Remake of Master Intenral Econet Module | Beebmaster | Y | Internal Econet | Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMEconet.html |
 | VideoNuLA | Palettemate Remada and improved. GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Prototyping | Video Socket | Master | Video | TBC | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
-| Beebscsi | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | ? | Internal SCSI/Modem | ALL * E | Storage | Kit | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
-| Small Mouse 2 | Universal USB to Quadrature mouse converter | simoni | TheCorfiot | User Port | ALL * E | User Interface | Custom | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=827 |
+| BeebSCSI | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | ? | Internal SCSI/Modem | ALL * E | Storage | Design Only | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
+| SmallyMouse2 | Universal USB to Quadrature mouse converter | simoni | TheCorfiot | User Port | ALL * E | User Interface | Prebuild | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=827 |
 | ATI | Tube Interface for the Electron | Dave Hitchins | Y | Cartridge |  | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5588 |
 | ARA | ROM Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5555 |
 | ABR | Advance Battery Backed Ram Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5672 |
@@ -67,6 +67,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Atom GODIL Video Adapter |  | Hoglet |  |  | Atom | Video |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=7320 |
 | Atom Tube Interface | Tube interface for CoPro on ATOM | Hoglet |  |  | Atom | Tube |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=10090 |
 | Atom FPGA |  | Hoglet (AlanD) |  | Tube | Atom | CoPro |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=6313 |
+| Beeb SD Card | Beeb SD card interfaces | SirMorris | Y | User Port | ALL *E | Storage | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=12689 |
 
 
 ***
