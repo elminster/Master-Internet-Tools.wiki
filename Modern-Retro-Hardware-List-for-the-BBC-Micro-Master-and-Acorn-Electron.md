@@ -2,8 +2,8 @@ Following is a list of Modern Hardware projects that have been created for the A
 
 ## _**The Main List**_
 
-| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
-|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| Product | Description | Designers | ActiveSupplier | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|----------------|------------|------------|----------|-------|---------|----------|------|
 | GoMMC | MMC storage system | John Kortink | EOL | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gommc/index.htm |
 | GoSDC | SDC Storage system | John Kortink | Y | ROM Slot | ALL * | Storage | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/gosdc/index.htm |
 | ReCo6502 | Remake of Acorn 6502 CoPro | John Kortink | EOL | Cheese | BBC B, Master | CoPro | Prebuild | Propriety | Commercial | http://www.zeridajh.org/hardware/reco6502/index.htm |
@@ -22,7 +22,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | 8MB RAM Disc | High Speed RAM disc | Sprow | Y | 1Mhz Bus | BBC B, Master | Storage | Prebuild | Propriety | Commercial | http://www.sprow.co.uk/bbc/ramdisc.htm |
 | Y2k ROM | Fixes Year 2000 problem on Master | Sprow | Y | ROM Slot | Master | ROM | Prebuild | Propriety | Commercial | http://www.sprow.co.uk/bbc/doomsday.htm |
 | ROM Cartridge | Spare ROM/RAM cartridges | Sprow | Y | Cartridge | Electron, Master | Cartridge | Prebuild | Propriety | Commercial | http://www.sprow.co.uk/bbc/cartridges.htm |
-| BeebSID | Expansion with C64 SID Music Chip | MartinB | S: Prime | 1Mhz Bus | ALL *E | Audio | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=2530&hilit=Beebsid |
+| BeebSID | Expansion with C64 SID Music Chip | MartinB/TomW | S: Prime | 1Mhz Bus | ALL *E | Audio | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=2530&hilit=Beebsid |
 | Master Ram Board | Remake of Slogger MRB | Prime | ? | CPU Socket | Electron | ShadowRAM | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=6729 |
 | Electron Plus 3 RAM/ROM  | Plus 3 RAM/ROM board | Prime | ? | Internal Plus3 | Electron | Expansion | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=8706 |
 | Electron User/UPURS Ports | Twin User and One UPURS Port | MartinB | Sixxdog_uk | Cartridge | Electron | Expansion |  | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=12817&hilit=Electron+user+port |
@@ -34,7 +34,8 @@ Following is a list of Modern Hardware projects that have been created for the A
 | BeebMaster Econet Clock | Econet Clock for running your own Econet network | Beebmaster | Y | Econet | BBC B, Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMClock.html |
 | BeedMaster Econet Module | Remake of Master Intenral Econet Module | Beebmaster | Y | Internal Econet | Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMEconet.html |
 | VideoNuLA | Palettemate Remada and improved. GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Prototyping | Video Socket | Master | Video | TBC | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
-| BeebSCSI | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | ? | Internal SCSI/Modem | ALL * E | Storage | Design Only | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
+| Internal 1Mhz connector Adaptor | Converts internal SCSI/Modem connect in Master to a stnadard 1Mhz bus connector. | simoni | ? | Internal SCSI/Modem | Master | Storage | Design Only | Open Source | Not for Profit | http://www.domesday86.com/?page_id=409 |
+| BeebSCSI | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | Y - flynnjs | 1Mhz Bus | ALL * E | Storage | Design Only | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
 | SmallyMouse2 | Universal USB to Quadrature mouse converter | simoni | TheCorfiot | User Port | ALL * E | User Interface | Prebuild | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=827 |
 | ATI | Tube Interface for the Electron | Dave Hitchins | Y | Cartridge |  | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5588 |
 | ARA | ROM Cartridge | Dave Hitchins | Y | Cartridge | Electron, Master | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=5555 |
@@ -42,7 +43,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | AP6 | Remake of PRES AP6. Internal ROM expansion for Plus1 | Dave Hitchins | Y | Internal Plus1 | Electron | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=6280 |
 | MGC | Mega Games Cartridge. Programmable 200+ Game slots with interative menu | Dave Hitchins | Y | Cartridge | Electron | Expansion | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=1&t=8246 |
 | AP5 | Remake of PRES AP5. User, Tube and 1Mhz Port Cart | Dave Hitchins | Y | Cartridge | Electron | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=8602 |
-| Match box copro | CoPro reproduced on a matchbox  | Hoglet/Flynnjs/BigEd | Y - flynnjs? | Tube | ALL *E | CoPro | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=8932 |
+| Match box copro | CoPro reproduced on a matchbox  | Hoglet/Flynnjs/BigEd | Y - flynnjs | Tube | ALL *E | CoPro | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=8932 |
 | BeebOPL | Yamaha circa 1980 Midi Chip Expansion | lazarusr | N | 1Mhz Bus | ALL *E | Audio | Kit | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?t=11434 |
 | Acorn Master Switcher | MOS ROM Switcher for BBC Master | ctorwy31 | Y | ROM Slot | Master | MOS | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | Turbo MMC | MMC Storage for Acorns | ctorwy31 | Y | User Port | ALL *E | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
