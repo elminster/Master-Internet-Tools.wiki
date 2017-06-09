@@ -86,25 +86,26 @@ Following is a list of Modern Hardware projects that have been created for the A
 ## _**DIY - Relevant DIY project not covered by above**_
 This section covers any recent new or remakes of DIY projects that dont have an equivalent kit/prebuilt option above. There are 1000's of other DIY projects in Mags, Books and on the Web; But only a handful of really useful ones (that have been reimagined) currently appear here.
 
-Product	Description	Designer/s	Active	Connection	Compatible	Category	Built	License	Org Type	URLs
-2 or more User Ports	Need more user ports on your BBC	Mike Cook	Sweh Rework	User Port	BBC B	Expansion	Design Only	Open Source	Not for Profit	http://sweh.spuddy.org/Beeb/2nd_User_Port/
-Electron Breakout Cartridge	Breakout circuit board in cartridge format for the Electron	Paul Boddie	N/A	Cartridge	Electron	Prototyping	PCB Only	Open Source	Not for Profit	https://oshpark.com/shared_projects/648KdmKd
-32k Flash Cart	Simple Flash memory cartridge	myelin	Y	Cartridge	Electron	Storage	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=12730
-USB Cart Interface	Read Electrons Cartridges from a PC/MAC	myelin	Y	Cartridge	Electron	Cart Reader	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=12964
-3-Cart Expansion	Plus1 Carrtridge Slot replacement, with one extra cartridge slots	myelin	Y	Cartridge	Electron	Expansion	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=13089
-Elk PiTubeDirect	Electron cartridge interface for PiTubeDirect	myelin	Y	Cartridge	Electron	CoPro	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=11325&start=720#p166961
-EEPROM 	Original EEPROM 'ROM' design, now incorporated into many projecs in the list.	MartinB	Various	ROM Slot	All	Expansion	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=7393&hilit=Eeprom
-Master UPURS Port	Plus 6522 boardinto internal Econet to turn into a user port for UPURS	Sydney	Y	Internal Econet	Master	Comms	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=7149
-Extra Master User Ports	Use the Internal SCSI/Modem port  for some extra user ports	Sydney	Y	Internal SCSI/Modem	Master	Comms	Design Only	Open Source	Not for Profit	http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9403
-High Density Disk 1772 Mod	High Density Disk Mod, versions for Beeb and Electron AP4	MartinB	Y	Disc IC Socket	All	Storage	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=1884&start=60#p14648
-MMBeeb	Much copied and tweaked MMC storage medium for the Beeb (and anything with a user port)	Martin Mather	Y - Stardot	User Port	ALL *E	Storage	Design Only	Open Source	Not for Profit	http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=1919&start=0
-Acorn Econet Clock V2	Acorn Econet Clock V2 remake	simoni	Y	Econet	ALL *E	Comms	Design Only	Open Source	Not for Profit	http://www.waitingforfriday.com/?p=19
-Acorn Speech PHROM TMS6100	Speech PHROM TMS6100 Remake	simoni	Y	Speech IC Sockets	BBC B	Audio	Design Only	Open Source	Not for Profit	http://www.waitingforfriday.com/?p=30
-BBC Master PSU Upgrade	60W Acorn BBC Master power supply upgrade	simoni	Y	N/A	Master	Power	Design Only	Open Source	Not for Profit	 http://www.waitingforfriday.com/?p=19
-beeb816	65816 upgrade for BBC Micro, including lots of fast RAM	BigEd/RichardE	Y	CPU Socket	BBC B, Master	Expansion	Design Only	Open Source	Not for Profit	https://github.com/BigEd/beeb816/
-ICE-T65/Z80/6809	In-Circuit Emulator for the 6502, 65C02, Z80, 6809 and 6809E 8-bit processors (socketed cpu req.)	Hoglet	Y	CPU Socket	ALL	Diagnostics	Design Only	Open Source	Not for Profit	https://github.com/hoglet67/AtomBusMon/wiki
-Upgrading 64k B+ to 128K	Instructions for DIYing a 128K B+	Various	Stardot	ROM Slot	BBC B+	Expansion	Design Only	Open Source	Not for Profit	http://stardot.org.uk/forums/viewtopic.php?f=3&t=9148
-Cheap 32k SRAM mod for Beeb	BBC Model B DIY 32K Sideways RAM	Retroclinic ?	Stardot		BBC B	Expansion	Design Only	Open Source	Not for Profit	http://www.retroclinic.com/acorn/swr/swr.htm
+| Product | Description | Designers | Active | Connection | Compatible | Category | Built | License | Org_Type | URLs |
+|---------|-------------|-----------|--------|------------|------------|----------|-------|---------|----------|------|
+| 2 or more User Ports | Need more user ports on your BBC | Mike Cook | Sweh Rework | User Port | BBC B | Expansion | Design Only | Open Source | Not for Profit | http://sweh.spuddy.org/Beeb/2nd_User_Port/ |
+| Electron Breakout Cartridge | Breakout circuit board in cartridge format for the Electron | Paul Boddie | N/A | Cartridge | Electron | Prototyping | PCB Only | Open Source | Not for Profit | https://oshpark.com/shared_projects/648KdmKd |
+| 32k Flash Cart | Simple Flash memory cartridge | myelin | Y | Cartridge | Electron | Storage | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12730 |
+| USB Cart Interface | Read Electrons Cartridges from a PC/MAC | myelin | Y | Cartridge | Electron | Cart Reader | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12964 |
+| 3-Cart Expansion | Plus1 Carrtridge Slot replacement, with one extra cartridge slots | myelin | Y | Cartridge | Electron | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13089 |
+| Elk PiTubeDirect | Electron cartridge interface for PiTubeDirect | myelin | Y | Cartridge | Electron | CoPro | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=11325&start=720#p166961 |
+| EEPROM  | Original EEPROM 'ROM' design, now incorporated into many projecs in the list. | MartinB | Various | ROM Slot | All | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=7393&hilit=Eeprom |
+| Master UPURS Port | Plus 6522 boardinto internal Econet to turn into a user port for UPURS | Sydney | Y | Internal Econet | Master | Comms | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=7149 |
+| Extra Master User Ports | Use the Internal SCSI/Modem port  for some extra user ports | Sydney | Y | Internal SCSI/Modem | Master | Comms | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9403 |
+| High Density Disk 1772 Mod | High Density Disk Mod, versions for Beeb and Electron AP4 | MartinB | Y | Disc IC Socket | All | Storage | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=1884&start=60#p14648 |
+| MMBeeb | Much copied and tweaked MMC storage medium for the Beeb (and anything with a user port) | Martin Mather | Y - Stardot | User Port | ALL *E | Storage | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=1919&start=0 |
+| Acorn Econet Clock V2 | Acorn Econet Clock V2 remake | simoni | Y | Econet | ALL *E | Comms | Design Only | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=19 |
+| Acorn Speech PHROM TMS6100 | Speech PHROM TMS6100 Remake | simoni | Y | Speech IC Sockets | BBC B | Audio | Design Only | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=30 |
+| BBC Master PSU Upgrade | 60W Acorn BBC Master power supply upgrade | simoni | Y | N/A | Master | Power | Design Only | Open Source | Not for Profit |  http://www.waitingforfriday.com/?p=19 |
+| beeb816 | 65816 upgrade for BBC Micro, including lots of fast RAM | BigEd/RichardE | Y | CPU Socket | BBC B, Master | Expansion | Design Only | Open Source | Not for Profit | https://github.com/BigEd/beeb816/ |
+| ICE-T65/Z80/6809 | In-Circuit Emulator for the 6502, 65C02, Z80, 6809 and 6809E 8-bit processors (socketed cpu req.) | Hoglet | Y | CPU Socket | ALL | Diagnostics | Design Only | Open Source | Not for Profit | https://github.com/hoglet67/AtomBusMon/wiki |
+| Upgrading 64k B+ to 128K | Instructions for DIYing a 128K B+ | Various | Stardot | ROM Slot | BBC B+ | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=9148 |
+| Cheap 32k SRAM mod for Beeb | BBC Model B DIY 32K Sideways RAM | Retroclinic ? | Stardot |  | BBC B | Expansion | Design Only | Open Source | Not for Profit | http://www.retroclinic.com/acorn/swr/swr.htm |
 
 ***
 
