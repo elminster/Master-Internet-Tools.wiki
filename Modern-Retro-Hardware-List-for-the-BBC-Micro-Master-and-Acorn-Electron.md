@@ -51,7 +51,8 @@ Following is a list of Modern Hardware projects that have been created for the A
 | EEPROM Cartridge | Acorn BBC Micro Master non-volatile EEPROM ROM cartridge + Free Snapper ROM | ctorwy31 | Y | Cartridge | Master | Cartridge | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | BBC Micro 1772 Disc Upgrade | 1772 Disc Upgrade PCB + DFS & DDFS ROMS | ctorwy31 | Y | Disc IC Socket | BBC B | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | 32kB RAM & 32kB ROM | 32 kB RAM/ROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/index.php/hardware/32kb-ram-32kb-rom |
-| 64kB EEPROM module | 64kB EEPROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/index.php/hardware/64kb-eeprom |
+| 64kB EEPROM Module | 64kB EEPROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/index.php/hardware/64kb-eeprom |
+| OS RAM Module |  | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13147 |
 | Model B paged ROM breakout boards | Access BBCs ROM externally | cmorley | Last Run | ROM Slot | BBC B | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12753 |
 | External PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Tube | ALL *E | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 | Under PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v, fits underneath to the external tube connector for use with Pi Zero only. | Kjell | Y | Tube | BBC, Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
@@ -69,6 +70,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Atom Tube Interface | Tube interface for CoPro on ATOM | Hoglet |  |  | Atom | Tube |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=10090 |
 | Atom FPGA |  | Hoglet (AlanD) |  | Tube | Atom | CoPro |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=6313 |
 | Beeb SD Card | Beeb SD card interfaces | SirMorris | Y | User Port | ALL *E | Storage | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=12689 |
+
 
 
 ***
