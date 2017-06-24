@@ -94,6 +94,7 @@ This section covers any recent new or remakes of DIY projects that dont have an 
 | USB Cart Interface | Read Electrons Cartridges from a PC/MAC | myelin | Y | Cartridge | Electron | Cart Reader | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12964 |
 | 3-Cart Expansion | Plus1 Carrtridge Slot replacement, with one extra cartridge slots | myelin | Y | Cartridge | Electron | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13089 |
 | Elk PiTubeDirect | Electron cartridge interface for PiTubeDirect | myelin | Y | Cartridge | Electron | CoPro | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=11325&start=720#p166961 |
+| Microcontroller UPURS cable | ATMEGA32U4-based UPURS cable | myelin | Y | User Port | ALL *E | Comms | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13299&sid=abc4d45cc022b22e1448e6e08a48da91 |
 | EEPROM  | Original EEPROM 'ROM' design, now incorporated into many projecs in the list. | MartinB | Various | ROM Slot | All | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=7393&hilit=Eeprom |
 | Master UPURS Port | Plus 6522 boardinto internal Econet to turn into a user port for UPURS | Sydney | Y | Internal Econet | Master | Comms | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=7149 |
 | Extra Master User Ports | Use the Internal SCSI/Modem port  for some extra user ports | Sydney | Y | Internal SCSI/Modem | Master | Comms | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9403 |
@@ -104,8 +105,12 @@ This section covers any recent new or remakes of DIY projects that dont have an 
 | BBC Master PSU Upgrade | 60W Acorn BBC Master power supply upgrade | simoni | Y | N/A | Master | Power | Design Only | Open Source | Not for Profit |  http://www.waitingforfriday.com/?p=19 |
 | beeb816 | 65816 upgrade for BBC Micro, including lots of fast RAM | BigEd/RichardE | Y | CPU Socket | BBC B, Master | Expansion | Design Only | Open Source | Not for Profit | https://github.com/BigEd/beeb816/ |
 | ICE-T65/Z80/6809 | In-Circuit Emulator for the 6502, 65C02, Z80, 6809 and 6809E 8-bit processors (socketed cpu req.) | Hoglet | Y | CPU Socket | ALL | Diagnostics | Design Only | Open Source | Not for Profit | https://github.com/hoglet67/AtomBusMon/wiki |
-| Upgrading 64k B+ to 128K | Instructions for DIYing a 128K B+ | Various | Stardot | ROM Slot | BBC B+ | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=9148 |
-| Cheap 32k SRAM mod for Beeb | BBC Model B DIY 32K Sideways RAM | Retroclinic ? | Stardot |  | BBC B | Expansion | Design Only | Open Source | Not for Profit | http://www.retroclinic.com/acorn/swr/swr.htm |
+| Upgrading 64k B+ to 128K | Instructions for DIYing a 128K B+ | Various | Stardot | ROM Slot | BBC B+ | Expansion | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9483 |
+| Cheap 32k SRAM mod for Beeb | BBC Model B DIY 32K Sideways RAM | Retroclinic ? | Stardot | N/A | BBC B | Expansion | Design Only | Open Source | Not for Profit | http://www.retroclinic.com/acorn/swr/swr.htm |
+| Atom YARRB | Yet Another RAM/ROM Board | Roland | Stardot | ROM Slot | Atom | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=11373 |
+| AtomSID | AtomSID Music Expansion | Prime | Stardot |  | Atom | Audio | Design Only | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=5053 |
+| AtomSID | AtomSID Music Expansion | oss003 | Stardot |  | Atom | Audio | Design Only | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=5053 |
+
 
 ***
 
