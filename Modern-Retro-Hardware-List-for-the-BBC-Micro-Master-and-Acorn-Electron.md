@@ -33,7 +33,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Master ROM Switcher | Master MOS Switch - 3.5, 3.2, 2.0 and 1.2 | RetroClinic | Y | ROM Slot | Master | MOS | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/retroclinic |
 | BeebMaster Econet Clock | Econet Clock for running your own Econet network | Beebmaster | Y | Econet | BBC B, Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMClock.html |
 | BeedMaster Econet Module | Remake of Master Intenral Econet Module | Beebmaster | Y | Internal Econet | Master | Comms | Prebuild | Other | Not for Profit | http://www.beebmaster.co.uk/BeebShop/BMEconet.html |
-| VideoNuLA | Palettemate Remada and improved. GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Prototyping | Video Socket | Master | Video | TBC | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
+| VideoNuLA | Palettemate Remada and improved. GFX mode that gives 16 colours in mode 2 and 4096 palette in  all modes | RobC | Y | Video Socket | Master | Video | Prebuild | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?p=169107#p169107 |
 | Internal 1Mhz connector Adaptor | Converts internal SCSI/Modem connect in Master to a stnadard 1Mhz bus connector. | simoni | ? | Internal SCSI/Modem | Master | Storage | Design Only | Open Source | Not for Profit | http://www.domesday86.com/?page_id=409 |
 | BeebSCSI | Emulate the original BBC Domesday Laser Video Disc system and provides a microSD storage card | simoni | Y - flynnjs | 1Mhz Bus | ALL * E | Storage | Design Only | Open Source | Not for Profit | http://www.domesday86.com/?page_id=400 |
 | SmallyMouse2 | Universal USB to Quadrature mouse converter | simoni | TheCorfiot | User Port | ALL * E | User Interface | Prebuild | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=827 |
@@ -52,7 +52,7 @@ Following is a list of Modern Hardware projects that have been created for the A
 | BBC Micro 1772 Disc Upgrade | 1772 Disc Upgrade PCB + DFS & DDFS ROMS | ctorwy31 | Y | Disc IC Socket | BBC B | Storage | Prebuild | Other | Commercial | http://www.ebay.co.uk/usr/ctorwy31 |
 | 32kB RAM & 32kB ROM | 32 kB RAM/ROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/index.php/hardware/32kb-ram-32kb-rom |
 | 64kB EEPROM Module | 64kB EEPROM kit | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/index.php/hardware/64kb-eeprom |
-| OS RAM Module |  | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13147 |
+| OS RAM Module (Extra 30k) | Code needs to be OS RAM Mod Aware | cmorley | Y | ROM Slot | BBC B | Expansion | Prebuild | Other | Not for Profit | http://www.boobip.com/hardware/osram/osram-technical |
 | Model B paged ROM breakout boards | Access BBCs ROM externally | cmorley | Last Run | ROM Slot | BBC B | Expansion | Custom | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=12753 |
 | External PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v | Kjell | Y | Tube | ALL *E | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
 | Under PiTubeDirect Signal Converter | Steps down voltage from 5v to 3.3v, fits underneath to the external tube connector for use with Pi Zero only. | Kjell | Y | Tube | BBC, Master | Tube | Prebuild | Open Source | Not for Profit | https://github.com/hoglet67/PiTubeDirect/wiki/Level-Shifter-options |
@@ -70,7 +70,6 @@ Following is a list of Modern Hardware projects that have been created for the A
 | Atom Tube Interface | Tube interface for CoPro on ATOM | Hoglet |  |  | Atom | Tube |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=10090 |
 | Atom FPGA |  | Hoglet (AlanD) |  | Tube | Atom | CoPro |  |  |  | http://stardot.org.uk/forums/viewtopic.php?f=44&t=6313 |
 | Beeb SD Card | Beeb SD card interfaces | SirMorris | Y | User Port | ALL *E | Storage | Prebuild | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=8&t=12689 |
-
 
 
 ***
@@ -104,7 +103,7 @@ This section covers any recent new or remakes of DIY projects that dont have an 
 | MMBeeb | Much copied and tweaked MMC storage medium for the Beeb (and anything with a user port) | Martin Mather | Y - Stardot | User Port | ALL *E | Storage | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=1919&start=0 |
 | Acorn Econet Clock V2 | Acorn Econet Clock V2 remake | simoni | Y | Econet | ALL *E | Comms | Design Only | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=19 |
 | Acorn Speech PHROM TMS6100 | Speech PHROM TMS6100 Remake | simoni | Y | Speech IC Sockets | BBC B | Audio | Design Only | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=30 |
-| BBC Master PSU Upgrade | 60W Acorn BBC Master power supply upgrade | simoni | Y | N/A | Master | Power | Design Only | Open Source | Not for Profit |  http://www.waitingforfriday.com/?p=19 |
+| BBC Master PSU Upgrade | 60W Acorn BBC Master power supply upgrade | simoni | Y | N/A | Master | Power | Design Only | Open Source | Not for Profit | http://www.waitingforfriday.com/?p=794 |
 | beeb816 | 65816 upgrade for BBC Micro, including lots of fast RAM | BigEd/RichardE | Y | CPU Socket | BBC B, Master | Expansion | Design Only | Open Source | Not for Profit | https://github.com/BigEd/beeb816/ |
 | ICE-T65/Z80/6809 | In-Circuit Emulator for the 6502, 65C02, Z80, 6809 and 6809E 8-bit processors (socketed cpu req.) | Hoglet | Y | CPU Socket | ALL | Diagnostics | Design Only | Open Source | Not for Profit | https://github.com/hoglet67/AtomBusMon/wiki |
 | Upgrading 64k B+ to 128K | Instructions for DIYing a 128K B+ | Various | Stardot | ROM Slot | BBC B+ | Expansion | Design Only | Open Source | Not for Profit | http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9483 |
@@ -112,6 +111,8 @@ This section covers any recent new or remakes of DIY projects that dont have an 
 | Atom YARRB | Yet Another RAM/ROM Board | Roland | Stardot | ROM Slot | Atom | Expansion | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=11373 |
 | AtomSID | AtomSID Music Expansion | Prime | Stardot |  | Atom | Audio | Design Only | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=5053 |
 | AtomSID | AtomSID Music Expansion | oss003 | Stardot |  | Atom | Audio | Design Only | Other | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=44&t=5053 |
+| Master Config Backup Mod | Using supercaps instead of batteries | Various | Stardot | N/A | Master | Repair | Design Only | Open Source | Not for Profit | http://stardot.org.uk/forums/viewtopic.php?f=3&t=13353 |
+
 
 
 ***
